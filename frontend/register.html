@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2316243A'/%3E%3Crect x='6' y='18' width='4' height='7' rx='1.5' fill='%232e8b6e'/%3E%3Crect x='11.3' y='14' width='4' height='11' rx='1.5' fill='%23a69228'/%3E%3Crect x='16.6' y='10' width='4' height='15' rx='1.5' fill='%23c85c16'/%3E%3Crect x='21.9' y='6' width='4' height='19' rx='1.5' fill='%239b90ff'/%3E%3C/svg%3E">
+<title>Create an account – Tudie</title>
+</head>
+<body>
+<div id="app-header"></div>
+<main id="main" class="auth-page">
+  <div class="wrap">
+    <div class="auth-shell">
+      <div class="auth-banner">
+        <h1>Create your account</h1>
+        <p>Your checks are saved privately, so you can look back at how things changed.</p>
+        <div class="scale-motif" aria-hidden="true"></div>
+      </div>
+      <div class="auth-card">
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="full_name">Full name</label>
+            <input id="full_name" name="full_name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <p class="hint" id="pwHint">At least 8 characters, including a letter and a number.</p>
+            <input id="password" name="password" type="password" autocomplete="new-password" required aria-describedby="pwHint">
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="date_of_birth">Date of birth</label>
+              <input id="date_of_birth" name="date_of_birth" type="date" required>
+            </div>
+            <div class="field">
+              <label for="gender">Gender <span class="muted">(optional)</span></label>
+              <select id="gender" name="gender">
+                <option value="">Choose…</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+                <option value="prefer_not">Prefer not to say</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400">
+              <input type="checkbox" name="ack" style="width:1.15rem;height:1.15rem;margin-top:.2rem;accent-color:var(--violet)">
+              <span>I understand Tudie gives information, not a diagnosis, and that I should contact emergency services if I think I need urgent help.</span>
+            </label>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Create account</button>
+        </form>
+        <p class="auth-alt">Already registered? <a href="login.html">Log in</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="app-footer"></div>
+<script src="js/config.js"></script>
+<!-- Models: data and rules -->
+<script src="js/models/catalogue.js"></script>
+<script src="js/models/questionnaire.js"></script>
+<script src="js/models/validation.js"></script>
+<script src="js/models/safety.js"></script>
+<script src="js/models/demo-model.js"></script>
+<script src="js/models/model-registry.js"></script>
+<script src="js/models/model-runtime.js"></script>
+<script src="js/models/demo-server.js"></script>
+<script src="js/models/api.model.js"></script>
+<script src="js/models/preferences.model.js"></script>
+<script src="js/models/account.model.js"></script>
+<script src="js/models/draft.model.js"></script>
+<script src="js/models/answers.model.js"></script>
+<!-- Views: draw the page -->
+<script src="js/views/common.view.js"></script>
+<script src="js/views/register.view.js"></script>
+<!-- Controllers: connect the two -->
+<script src="js/controllers/common.controller.js"></script>
+<script src="js/controllers/register.controller.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "tudie-api",
+  "version": "1.0.0",
+  "description": "Tudie REST API \u2013 Node.js/Express backend (SRS \u00a72.1)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  }
+}

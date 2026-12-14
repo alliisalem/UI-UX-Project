@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2316243A'/%3E%3Crect x='6' y='18' width='4' height='7' rx='1.5' fill='%232e8b6e'/%3E%3Crect x='11.3' y='14' width='4' height='11' rx='1.5' fill='%23a69228'/%3E%3Crect x='16.6' y='10' width='4' height='15' rx='1.5' fill='%23c85c16'/%3E%3Crect x='21.9' y='6' width='4' height='19' rx='1.5' fill='%239b90ff'/%3E%3C/svg%3E">
+<title>Tudie – check your symptoms or injury</title>
+<meta name="description" content="Tudie asks a few focused questions about your injury or symptoms, then tells you what they most resemble and whether you should see a doctor.">
+</head>
+<body>
+<div id="app-header"></div>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Hurt yourself, or feeling off? Know what to do next.</h1>
+        <p class="lede">Tudie asks a few focused questions about your injury or symptoms, checks for warning signs first, then shows what your answers most resemble and whether you should see a doctor.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="register.html">Start a free check</a>
+          <a class="btn btn-ghost" href="login.html">I already have an account</a>
+        </div>
+      </div>
+      <div class="hero-demo" aria-label="Example question from a Tudie check">
+        <ol class="q-progress" aria-hidden="true">
+          <li class="done">Problem</li><li class="done">Symptoms</li><li class="current">Details</li><li>Safety</li><li>Review</li>
+        </ol>
+        <h3>How much does it hurt right now?</h3>
+        <p class="muted small">0 means no pain. 10 is the worst pain you can imagine.</p>
+        <div class="pain-scale" role="radiogroup" aria-label="Example pain scale" id="heroScale"></div>
+        <p class="pain-readout" id="heroReadout" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-intro">
+        <h2>How a check works</h2>
+        <p class="muted">Most people finish in about three minutes, without any medical knowledge.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Tell us the problem</h3><p>Pick the kind of problem and describe it in your own words.</p></li>
+        <li><h3>Answer a few questions</h3><p>Questions change based on what you have already said, so you only see what matters.</p></li>
+        <li><h3>Safety check first</h3><p>If any answer is a warning sign, Tudie tells you to get urgent care instead of guessing.</p></li>
+        <li><h3>See your result</h3><p>What your answers most resemble, how sure the model is, and sensible next steps. It is saved to your history.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-intro">
+        <h2>What Tudie covers</h2>
+        <p class="muted">This prototype supports four kinds of everyday problem. Anything else needs a pharmacist, doctor or emergency service.</p>
+      </div>
+      <div class="covers" id="covers"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="safety-band">
+        <div>
+          <h2>Tudie is not a diagnosis</h2>
+          <p>Results come from a machine-learning model trained on synthetic example data. They can be wrong. Use them to decide what to do next, never as a reason to delay care.</p>
+        </div>
+        <div>
+          <h3>Call emergency services straight away if you have</h3>
+          <ul>
+            <li>Severe difficulty breathing or chest pain</li>
+            <li>Sudden weakness or drooping on one side of the face or body</li>
+            <li>A sudden, severe headache unlike any before</li>
+            <li>A limb that looks deformed, or bone through the skin</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="app-footer"></div>
+<script src="js/config.js"></script>
+<!-- Models: data and rules -->
+<script src="js/models/catalogue.js"></script>
+<script src="js/models/questionnaire.js"></script>
+<script src="js/models/validation.js"></script>
+<script src="js/models/safety.js"></script>
+<script src="js/models/demo-model.js"></script>
+<script src="js/models/model-registry.js"></script>
+<script src="js/models/model-runtime.js"></script>
+<script src="js/models/demo-server.js"></script>
+<script src="js/models/api.model.js"></script>
+<script src="js/models/preferences.model.js"></script>
+<script src="js/models/account.model.js"></script>
+<script src="js/models/draft.model.js"></script>
+<script src="js/models/answers.model.js"></script>
+<!-- Views: draw the page -->
+<script src="js/views/common.view.js"></script>
+<script src="js/views/index.view.js"></script>
+<!-- Controllers: connect the two -->
+<script src="js/controllers/common.controller.js"></script>
+<script src="js/controllers/index.controller.js"></script>
+</body>
+</html>
